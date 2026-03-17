@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Idea Graveyard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>⚰️ Idea Graveyard</h1>
+<button onclick="toggleMode()">🌙</button>
+</header>
+
+<div class="container">
+
+<h2>Post Your Failed Idea 🚀</h2>
+
+<input id="title" placeholder="Startup Name">
+<textarea id="desc" placeholder="Idea Description"></textarea>
+<textarea id="reason" placeholder="Why it failed?"></textarea>
+
+<button onclick="addIdea()">Post</button>
+
+<input id="search" placeholder="🔍 Search..." onkeyup="searchIdeas()">
+
+<div id="ideas"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
